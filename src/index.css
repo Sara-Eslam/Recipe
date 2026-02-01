@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+body{
+    background-color: #F4F2EE;
+}
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 600;
+  font-style: normal;
+}
